@@ -143,7 +143,7 @@ def ventana_principal():
     pantalla.title("CLASIFICADOR DE PCB'S")
     pantalla.attributes("-fullscreen", True)
 
-    imagenF = PhotoImage(file="SetUp/lol.png")
+    imagenF = PhotoImage(file="SetUp/2.png")
     background = Label(image=imagenF)
     background.place(x=0, y=0, relwidth=1, relheight=1)
 
